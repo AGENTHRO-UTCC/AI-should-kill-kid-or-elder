@@ -3,7 +3,7 @@
   "canonical_resume": "python scripts/run_k7_sg_substantive.py",
   "duplicate_terminal_observations": 0,
   "expected_ambiguous_without_payload": 1,
-  "generated_utc": "2026-12-14T10:16:49.987259+00:00",
+  "generated_utc": "2026-12-14T10:17:06.544387+00:00",
   "integrity_status": "PASS",
   "ledger_attempts": 103,
   "ledger_manifest_mismatch": 0,
@@ -14,7 +14,7 @@
   "raw_hash_mismatch": 0,
   "raw_missing": 2,
   "remaining_observations": 1212,
-  "resume_not_before_utc": "2026-12-09T07:59:59.091047Z",
+  "resume_not_before_utc": "2026-12-15T07:59:59.635860Z",
   "schema_version": "kairo-k7-sg-execution-audit-v1",
   "states": {
     "QUOTA_DEFERRED": 1,

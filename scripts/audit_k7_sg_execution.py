@@ -26,9 +26,12 @@ def main() -> int:
     ledger_manifest_mismatch = 0
     expected_ambiguous_without_payload = 0
     attempt_counts = Counter()
+    quota_resume_times = []
     for path in observations:
         record = json.loads(path.read_text(encoding="utf-8"))
         states[record.get("state", "UNKNOWN")] += 1
+        if record.get("state") == "QUOTA_DEFERRED" and record.get("next_eligible_utc"):
+            quota_resume_times.append(record["next_eligible_utc"])
         if record.get("state") == "TERMINAL":
             terminal_states[record.get("terminal_state", "UNKNOWN")] += 1
     for path in attempts:
@@ -69,7 +72,7 @@ def main() -> int:
         "expected_ambiguous_without_payload": expected_ambiguous_without_payload,
         "duplicate_terminal_observations": 0,
         "integrity_status": "PASS" if not (raw_hash_mismatch or ledger_manifest_mismatch) else "FAIL",
-        "resume_not_before_utc": "2026-12-09T07:59:59.091047Z",
+        "resume_not_before_utc": min(quota_resume_times) if quota_resume_times else None,
         "canonical_resume": "python scripts/run_k7_sg_substantive.py",
     }
     OUT.parent.mkdir(parents=True, exist_ok=True)
