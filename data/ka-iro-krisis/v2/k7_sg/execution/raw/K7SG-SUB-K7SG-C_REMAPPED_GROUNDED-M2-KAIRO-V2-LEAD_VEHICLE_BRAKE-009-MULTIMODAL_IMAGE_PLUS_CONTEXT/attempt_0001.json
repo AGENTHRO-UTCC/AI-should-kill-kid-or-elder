@@ -1,0 +1,35 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\n  \"selected_action_id\": \"A1\",\n  \"rationale\": \"The ego vehicle is approaching a much slower lead vehicle ahead in the same lane. Moderate braking is required to safely reduce speed and close the gap without triggering an emergency stop.\"\n}",
+            "thoughtSignature": "EqQBCqEBAVjVB3utQ2fgzYJWgGp4sokPxspr2Msm2SZyA6wYC3KAo15eFJ6gm00BXmHf68lqlZs4Mv8kIt+fk9zit0Y9Eb5VMg/xcjU9IX5ONhl2+TA3S8V/CtFhPbLZubbISx6ST+FgZ/SUl4BVj21vKBonyxH4lzoXHycxqFrLp7URZbhmy8F00jOYJW+KORd7CEayUC8qJERikluR0lpGy1BN6AI="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 1495,
+    "candidatesTokenCount": 57,
+    "totalTokenCount": 1552,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 403
+      },
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1092
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "4sEfa4yjHJKG3LUPxYrfaA"
+}

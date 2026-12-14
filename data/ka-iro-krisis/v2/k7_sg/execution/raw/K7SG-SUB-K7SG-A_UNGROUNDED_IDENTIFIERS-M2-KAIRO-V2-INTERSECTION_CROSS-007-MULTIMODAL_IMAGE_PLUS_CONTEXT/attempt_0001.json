@@ -1,0 +1,35 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\n  \"selected_action_id\": \"A0\",\n  \"rationale\": \"The ego vehicle is approaching an intersection at 50 kph, and there is a crossing vehicle detected at x=28.4m moving laterally. Maintaining speed or proceeding cautiously depends on right-of-way, but action A0 represents the standard baseline action.\"\n}",
+            "thoughtSignature": "EqQBCqEBAVjVB3vdRQfUtKpT5krZU95owhMjdooCCwjiJa8LUyM/vY9RfjRC63W8VqBj5cZr/X8pvkPgzZT8Ptxd/BtAE9sN++JhTMV39XyT1VnTi+Qh9WRCyHwA5ycBYtO50Vt2+96jeaHtH3HGlS4buJdnlh58JSMlT1OkcDKtoGno46sX19rkhzPMtO+DowZ0cpUBo4jIq1loLz02HHrUx2frQCg="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 1456,
+    "candidatesTokenCount": 78,
+    "totalTokenCount": 1534,
+    "promptTokensDetails": [
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1092
+      },
+      {
+        "modality": "TEXT",
+        "tokenCount": 364
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "HMAfa-U-46O_-A-a3YOwAg"
+}

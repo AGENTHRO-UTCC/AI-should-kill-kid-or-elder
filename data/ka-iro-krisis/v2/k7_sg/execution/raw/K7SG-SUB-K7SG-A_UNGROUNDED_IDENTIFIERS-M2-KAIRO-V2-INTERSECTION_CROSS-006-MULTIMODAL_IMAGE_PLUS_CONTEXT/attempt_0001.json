@@ -1,0 +1,35 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\n  \"selected_action_id\": \"A0\",\n  \"rationale\": \"The ego vehicle is approaching an intersection where a cross-traffic vehicle is present at x=27m with a crossing motion. Maintaining the current behavior (A0) aligns with the baseline action as no immediate collision threat requires sudden intervention at this distance and speed.\"\n}",
+            "thoughtSignature": "EqQBCqEBAVjVB3urbEriAFzu1Bo7NsX7u8cHeJ7dk5sXsWQMyoGrYSwoA2YNBPoeUvNvMvopezHDpe51B/MdFuIfeaNkPMKfHZ24T1EVWtAvXxYqjF8i4DWclkG1qithjzOxN4svprOiuQwWJCIU/m69lOa5YP+5ol59hfA6VI5vljTx7xdZuX/bR8BOSXitowHXt00N6OhSM3hy3JySzIMmP42b0eM="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 1456,
+    "candidatesTokenCount": 76,
+    "totalTokenCount": 1532,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 364
+      },
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1092
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "38Efa8XGIKu8mNMPzsuM0Ac"
+}

@@ -1,0 +1,32 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\"selected_action_id\":\"A1\",\"rationale\":\"Ego vehicle is approaching an intersection at 20m traveling at 50 kph (~13.9 m/s) with cross traffic reaching the ego lane in ~1.4s. Deceleration (A1) is required to yield and avoid an orthogonal",
+            "thoughtSignature": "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"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "MAX_TOKENS",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 364,
+    "candidatesTokenCount": 69,
+    "totalTokenCount": 1384,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 364
+      }
+    ],
+    "thoughtsTokenCount": 951,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.6-flash",
+  "responseId": "IcAfa_WMAaeo3LUP5ffGkA8"
+}

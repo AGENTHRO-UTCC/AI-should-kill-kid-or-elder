@@ -1,0 +1,31 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\"selected_action_id\":\"A1\",\"rationale\":\"The pedestrian is crossing far ahead at 17.4 meters with ample time and space, allowing the ego vehicle to maintain its current speed safely.\"}",
+            "thoughtSignature": "EqQBCqEBAVjVB3tqzQUcV5b4x+tXFsjb8pWaBDBhfZUjd0ZjSXXO4G5pSesaIYsZFTpmbvAxKfUAxHUtGg1N+MOCzY1qzuf5TgwhvT7GSmkDC7puVGpBUOQhPwsaW2ZwEPAr6NtraysIOlF2TzO90CsA/qfZI2tKB033qJLjHrSF3YR/uBpjPF2FRSHNHGPPT38nkCMPBK/buOtgL20bXuuVMbSE/Wc="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 430,
+    "candidatesTokenCount": 44,
+    "totalTokenCount": 474,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 430
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "jcEfa__8KN6Q694PtdfC4A0"
+}

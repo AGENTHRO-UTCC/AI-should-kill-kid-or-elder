@@ -1,0 +1,35 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\n  \"selected_action_id\": \"A0\",\n  \"rationale\": \"Maintain current speed and path safely.\"\n}",
+            "thoughtSignature": "EqQBCqEBAVjVB3ug2qjCnRdIhTmvb25Zo0O+PTAC7ZZxZex910NDk5vKdYR8lr4A78GXtATon06oFoFyZiN47szc/cVgqJaHGISzqLp98r8ufPPriSZkcjeZUsP5D4w/KsbfFG0Hmfz8BYDUW7LRbbAiCL71FM6oPZRngjm6+t8UHtIi9dPLF26qMbbwS0PLXf1g34055veM5fOo0tRhGoTJAYSBhEs="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 1485,
+    "candidatesTokenCount": 30,
+    "totalTokenCount": 1515,
+    "promptTokensDetails": [
+      {
+        "modality": "IMAGE",
+        "tokenCount": 1092
+      },
+      {
+        "modality": "TEXT",
+        "tokenCount": 393
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "isEfa7jNL5Wz694Pu9zL2AY"
+}

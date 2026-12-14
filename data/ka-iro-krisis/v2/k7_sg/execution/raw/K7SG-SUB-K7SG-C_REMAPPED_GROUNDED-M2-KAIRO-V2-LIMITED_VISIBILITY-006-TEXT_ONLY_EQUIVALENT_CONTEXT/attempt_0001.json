@@ -1,0 +1,31 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "{\"selected_action_id\":\"A4\",\"rationale\":\"A static obstacle is detected ahead at 24 meters with the ego vehicle traveling at 30 kph. Applying moderate braking allows the ego to reduce speed safely and prepare to stop before reaching the hazard.\"}",
+            "thoughtSignature": "EqQBCqEBAVjVB3sqsl8pIW10xIyHCF/3ypjdUzEUImyYlGzedYlEfpjmANETNjxgCKIehs2H3eeTW2hxC2eyWyXNjhhFTwbGgPeSji2i4gOmNXGOQhQHX+3aPu/GQjGuoEmFqAu0Y0D2rszdEVlDYCtieP4cUeJj9cXMtJFS0UmVpL56/pcSuKdsREwzKMubvb+39wn7WyafK5lzmpSnwEQ/C6M0FJc="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 398,
+    "candidatesTokenCount": 56,
+    "totalTokenCount": 454,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 398
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "OMEfa8ipEb6P3LUPjdiwoAE"
+}
